@@ -49,3 +49,4 @@ COPY --from=builder /tmp/install/${TARGETOS}/${TARGETARCH}/bin/*   /usr/bin/
 
 #====modify====
 CMD ["/usr/bin/agent"]
+# trigger
