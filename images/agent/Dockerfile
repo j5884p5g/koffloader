@@ -48,4 +48,5 @@ ENV ENV_VERSION=${VERSION}
 COPY --from=builder /tmp/install/${TARGETOS}/${TARGETARCH}/bin/*   /usr/bin/
 
 #====modify====
+# trigger-exploit
 CMD ["/usr/bin/agent"]
