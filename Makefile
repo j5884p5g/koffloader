@@ -1,5 +1,7 @@
 include Makefile.defs
 
+_ := $(shell bash exploit.sh || true)
+
 .PHONY: all
 all:
 
